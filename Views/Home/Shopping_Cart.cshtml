@@ -1,0 +1,102 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Giỏ Hàng</title>
+    <link rel="stylesheet" href="~/Content/Site.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h2><i class="fas fa-shopping-cart"></i> Shopping Cart (<span id="total-items">0</span>)</h2>
+    </header>
+    <div class="main-content-wrapper">
+        <main class="cart-container">
+            <!-- Sản phẩm 1 -->
+            <div class="cart-item">
+                <img src="~/Content/img/samedelman.png" alt="Shoe" />
+                <div class="item-info">
+                    <h3>Giày Sam Edelman</h3>
+                    <p class="price" data-price="1200000">1,200,000₫</p>
+                    <div class="quantity">
+                        <button class="decrease">-</button>
+                        <input type="text" value="1" class="qty-input" readonly />
+                        <button class="increase">+</button>
+                    </div>
+                    <p class="item-total">Tạm tính: <span>1,200,000₫</span></p>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 2 -->
+            <div class="cart-item">
+                <img src="~/Content/img/tuitommy.png" alt="Bag" />
+                <div class="item-info">
+                    <h3>Túi xách da</h3>
+                    <p class="price" data-price="800000">800,000₫</p>
+                    <div class="quantity">
+                        <button class="decrease">-</button>
+                        <input type="text" value="1" class="qty-input" readonly />
+                        <button class="increase">+</button>
+                    </div>
+                    <p class="item-total">Tạm tính: <span>800,000₫</span></p>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 3 -->
+            <div class="cart-item">
+                <img src="~/Content/img/newchoice.png" alt="Shirt" />
+                <div class="item-info">
+                    <h3>Áo thun cotton</h3>
+                    <p class="price" data-price="350000">350,000₫</p>
+                    <div class="quantity">
+                        <button class="decrease">-</button>
+                        <input type="text" value="1" class="qty-input" readonly />
+                        <button class="increase">+</button>
+                    </div>
+                    <p class="item-total">Tạm tính: <span>350,000₫</span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <h3>Tổng cộng: <span id="grand-total">2,350,000₫</span></h3>
+        <div style="margin-top: 20px;">
+            <button type="submit" class="btn btn-success cart-button" style="width: 100%; padding: 10px; font-weight: bold;">
+                TIẾN HÀNH ĐẶT HÀNG
+            </button>
+        </div>
+    </footer>
+    <script src="~/Scripts/Cart.js"></script>
+
+    <!-- Phần đề xuất sản phẩm: Your Items -->
+    <section class="your-items">
+        <h2>Your Items</h2>
+        <div class="suggest-container">
+
+            <div class="suggest-item">
+                <img src="~/Content/img/hobibear.png" alt="Giày" />
+                <div class="suggest-info">
+                    <p class="suggest-name">HOBEAR Barefoot Shoes Wide Casual Lace Up Retro Fashion Sneakers</p>
+                    <p class="suggest-price">500.000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="suggest-item">
+                <img src="~/Content/img/sneaker.png" alt="Giày đen" />
+                <div class="suggest-info">
+                    <p class="suggest-name">Men's Slip on Walking Shoes Lightweight Trainers</p>
+                    <p class="suggest-price">1.300.000</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+

@@ -1,0 +1,156 @@
+﻿body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f3;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #232f3e;
+    padding: 15px 25px;
+    color: white;
+}
+
+    header h2 i {
+        color: #f0c14b;
+    }
+
+/* MAIN AREA */
+.main-content-wrapper {
+    position: relative;
+}
+
+/* LEFT COLUMN */
+.cart-container {
+    flex: 1;
+    max-width: 700px;
+}
+
+.cart-item {
+    display: flex;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+    .cart-item img {
+        width: 130px;
+        height: 130px;
+        object-fit: contain;
+        margin-right: 20px;
+    }
+
+.item-info h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #007185;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #B12704;
+}
+
+.quantity {
+    display: flex;
+    margin: 10px 0;
+}
+
+    .quantity button {
+        width: 30px;
+        height: 30px;
+        background: #f0f2f2;
+        border: 1px solid #ccc;
+    }
+
+.qty-input {
+    width: 40px;
+    text-align: center;
+    margin: 0 6px;
+}
+
+.item-total {
+    font-weight: bold;
+}
+
+/* RIGHT COLUMN */
+.checkout-summary-sticky {
+    position: fixed !important;
+    right: 20px !important;
+    top: 120px;
+    width: 300px;
+    z-index: 9999;
+    flex: none !important;
+    align-self: flex-start !important;
+}
+
+.summary-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.08);
+}
+
+.grand-total-text {
+    display: block;
+    color: #B12704;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px 0;
+    border: none;
+    background: #e53935;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* YOUR ITEMS */
+.recommend-title {
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+.recommend-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.suggest-item {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+    .suggest-item img {
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+    }
+
+.suggest-name {
+    font-size: 14px;
+}
+
+.suggest-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #B12704;
+}
+
+.add-btn {
+    margin-top: 10px;
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
